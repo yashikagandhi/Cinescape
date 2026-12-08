@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Yeh Prem Mol Liya</title>
+        <style>
+            .bookBtn{
+                background-color: red;
+                color: white;
+                font-size: 15px;
+                padding: 12px;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            .bookBtn:hover{
+                background-color: brown;
+            }
+
+            .container {
+                display: flex;
+            }
+
+            .text{
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .image{
+                width: 200px;
+                height: 300px;
+                border-radius: 20px;
+                margin: 20px;
+            }
+
+            .banner{
+                position: relative;
+
+                background-image:
+                linear-gradient(
+                    to right,
+                    rgba(0, 0, 0, 1) 0%,
+                    rgba(0, 0, 0, 0.95) 25%,
+                    rgba(0, 0, 0, 0.75) 45%,
+                    rgba(0, 0, 0, 0.25) 75%,
+                    rgba(0, 0, 0, 0.6) 100%
+                ),
+                url("/images/YehPremMolLiya.jpg");
+
+                background-size: 100% 100%;
+                background-position: top;
+                background-repeat: no-repeat;
+
+                color: white;
+            }
+
+        </style>
+    </head>
+    <body>
+
+
+
+
+        <div class = "banner">
+        <div class = "container"><img src="/images/YehPremMolLiya.jpg" alt="Yeh Prem Mol Liya" class = "image">
+        <div class = "text"><h1>Yeh Prem Mol Liya</h1>
+        <button class = "bookBtn">Book Tickets</button></div>
+        </div>
+        </div>
+    </body>
+</html>
