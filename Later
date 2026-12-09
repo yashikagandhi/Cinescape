@@ -1,0 +1,124 @@
+        <h2>Recommended Movies</h2>
+
+        <div class="container-fluid mt-3">
+
+            <div class="row">
+
+            
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure  class = "card">
+                <a href="YehPremMolLiya.html" target="_blank"><img src="/images/YehPremMolLiya.jpg" alt="Yeh Prem Mol Liya" class="card-img-top"></a>
+                <figcaption class = "card-body">
+                    <h3>Yeh Prem Mol Liya</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>    
+                
+            </figure>
+            </div>
+
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure class = "card">
+                <img src="/images/Ramayana.jpg" alt="Ramayana" class="card-img-top" >
+                <figcaption class = "card-body">
+                    <h3>Ramayana</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure class = "card">
+                <img src="/images/AvengersDoomsday.jpg" alt="Avengers:Doomsday" class="card-img-top">
+                <figcaption class = "card-body">
+                    <h3>Avengers: Doomsday</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure class = "card">
+                <img src="/images/GunmaasterG9.jpg" alt="Gunmaaster:G9" class="card-img-top">
+                <figcaption class = "card-body">
+                    <h3>Gunmaaster G9</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure class = "card">
+                <img src="/images/Eetha.jpg" alt="Eetha" class="card-img-top">
+                <figcaption class = "card-body">
+                    <h3>Eetha</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+
+            
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure class = "card">
+                <img src="/images/YouCanSeeEverything.jpg" alt="You Can See Everything" class="card-img-top">
+                <figcaption class = "card-body">
+                    <h3>You Can See Everything</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure class = "card">
+                <img src="/images/Matrubhumi.jpg" alt="Matrubhumi" class="card-img-top">
+                <figcaption class = "card-body">
+                    <h3>Matrubhumi</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure class = "card">
+                <img src="/images/KingOfSalangpur.jpg" alt="King of Salangpur" class="card-img-top">
+                <figcaption class = "card-body">
+                    <h3>King of Salangpur</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+            <figure class = "card">
+                <img src="/images/Dune.jpg" alt="Dune" class="card-img-top">
+                <figcaption class = "card-body">
+                    <h3>Dune</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 p-3">
+
+            <figure class = "card">
+                <img src="/images/AadiAnant.jpg" alt="AadiAnant" class="card-img-top">
+                <figcaption class = "card-body">
+                    <h3>AadiAnant</h3>
+                    <p>They are ready to pay the price of love! Experience the emotions of Yeh Prem Mol Liya.</p>
+                    <button>Add to Watchlist</button>
+                </figcaption>
+            </figure>
+            </div>
+            </div>
+
+
+        </div>

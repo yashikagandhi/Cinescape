@@ -28,16 +28,16 @@
                 
                 <div class="col-12 col-md order-3 order-md-2">
 
-                    <form action="/search" method="get"
-                        role="search" class="d-flex">
+                    <form action="/search" method="get" role="search" class="d-flex">
 
                         <input type="search"
                             name="q"
                             placeholder="Search movies..."
                             aria-label="Search movies"
-                            class="form-control">
+                            class="form-control"
+                            id = "q">
 
-                        <button type="submit" class="btn btn-dark ms-2">
+                        <button type="button" class="btn btn-dark ms-2" id="searchBtn">
                             Search
                         </button>
 
@@ -46,7 +46,7 @@
                 </div>
 
                 
-                <div class="col-auto ms-auto order-2 order-md-3">
+                <div class="col-auto ms-auto order-2 order-md-3 d-flex gap-3">
 
                     <div class="dropdown">
 
@@ -69,7 +69,22 @@
 
                         </ul>
 
+
                     </div>
+
+
+                    <button type="button" 
+                    class="btn btn-outline-success dropdown-toggle"
+                     id = "watchlist"
+                     data-bs-toggle="dropdown"
+                     aria-expanded="false">
+                     Items added to Watchlist
+                    </button>
+
+                    <ul class="dropdown-menu dropdown-menu-end" id = "watchlist-menu">
+
+                    </ul>
+
 
                 </div>
 
@@ -146,34 +161,58 @@
 
         <h2>The Best of Live Events</h2>
 
-        <section>
-            <figure>
-                <img src="/images/comedyShows.jpg" alt="Yeh Prem Mol Liya" class="shows">
-                <figcaption><h3>Comedy Shows</h3></figcaption>
-            </figure>
+        <div class="container-fluid mt-3">
 
-            <figure>
-                <img src="/images/AmusementPark.jpg" alt="Amusement Park" class="shows">
-                <figcaption><h3>Amusement Park</h3></figcaption>
-            </figure>
+            <div class="row">
 
-            <figure>
-                <img src="/images/TheatreShows.jpg" alt="Theatre Shows" class="shows">
-                <figcaption><h3>Theatre Shows</h3></figcaption>
-            </figure>
+                <div class="col-12 col-sm-6 col-md-3 col-lg-2 p-3">
+                    <figure class="card-img-top">
+                        <img src="/images/comedyShows.jpg" alt="Yeh Prem Mol Liya" class="shows">
+                        <figcaption class = "card-body">
+                            <h3>Comedy Shows</h3>
+                        </figcaption>
+                    </figure>
+                </div>
 
-            <figure>
-                <img src="/images/kids.jpg" alt="Kids" class="shows">
-                <figcaption><h3>Kids</h3></figcaption>
-            </figure>
+                <div class="col-12 col-sm-6 col-md-3 col-lg-2 p-3">
+                    <figure class="card-img-top">
+                        <img src="/images/AmusementPark.jpg" alt="Amusement Park" class="shows">
+                        <figcaption class = "card-body">
+                            <h3>Amusement Park</h3>
+                        </figcaption>
+                    </figure>
+                </div>
 
-            <figure>
-                <img src="/images/Adventure&Fun.jpg" alt="Adventure and Fun" class="shows">
-                <figcaption><h3>Adventure & Fun</h3></figcaption>
-            </figure>
+                <div class="col-12 col-sm-6 col-md-3 col-lg-2 p-3">
+                    <figure class="card-img-top">
+                        <img src="/images/TheatreShows.jpg" alt="Theatre Shows" class="shows">
+                        <figcaption class = "card-body">
+                            <h3>Theatre Shows</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-3 col-lg-2 p-3">
+                    <figure class="card-img-top">
+                        <img src="/images/kids.jpg" alt="Kids" class="shows">
+                        <figcaption class = "card-body">
+                            <h3>Kids</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-3 col-lg-2 p-3">
+                    <figure class="card-img-top">
+                        <img src="/images/Adventure&Fun.jpg" alt="Adventure and Fun" class="shows">
+                        <figcaption class = "card-body">
+                            <h3>Adventure & Fun</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
 
             
-        </section>
 
         <footer>
             <div class="hr-with-image">

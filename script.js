@@ -106,7 +106,7 @@ function SearchById(id) {
 
 function SearchByName(name) {
     for (let i = 0; i<movieCollection2.length; i++){
-        if (movieCollection2[i].name == name){
+        if (movieCollection2[i].name.toLowerCase() == name.toLowerCase()){
             return movieCollection2[i];
         }
     }
