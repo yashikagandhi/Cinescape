@@ -9,7 +9,8 @@ const movieCollection2 = [
         releaseYear: 2010,
         ticketPrice: 250,
         isAvailable: true,
-        image: "/images/Ramayana.jpg"
+        image: "/images/Ramayana.jpg",
+        city: ["Mumbai", "Delhi", "Lucknow", "Pune", "Chennai"]
     },
 
     {
@@ -21,7 +22,8 @@ const movieCollection2 = [
         releaseYear: 2014,
         ticketPrice: 300,
         isAvailable: true,
-        image: "/images/YehPremMolLiya.jpg"
+        image: "/images/YehPremMolLiya.jpg",
+        city: ["Mumbai", "Delhi"]
     },
 
     {
@@ -33,7 +35,8 @@ const movieCollection2 = [
         releaseYear: 2026,
         ticketPrice: 350,
         isAvailable: true,
-        image: "/images/AvengersDoomsday.jpg"
+        image: "/images/AvengersDoomsday.jpg",
+        city: ["Pune", "Lucknow"]
     },
 
     {
@@ -45,7 +48,8 @@ const movieCollection2 = [
         releaseYear: 2023,
         ticketPrice: 200,
         isAvailable: true,
-        image: "/images/GunmaasterG9.jpg"
+        image: "/images/GunmaasterG9.jpg",
+        city: ["Delhi", "Pune", "Mumbai"]
     },
 
     {
@@ -57,7 +61,8 @@ const movieCollection2 = [
         releaseYear: 2016,
         ticketPrice: 180,
         isAvailable: false,
-        image: "/images/Eetha.jpg"
+        image: "/images/Eetha.jpg",
+        city: ["Chennai", "Mumbai", "Delhi", "Lucknow"]
     },
 
     {
@@ -69,7 +74,8 @@ const movieCollection2 = [
         releaseYear: 2021,
         ticketPrice: 280,
         isAvailable: true,
-        image: "/images/Dune.jpg"
+        image: "/images/Dune.jpg",
+        city: ["Chennai"]
     },
 
     {
@@ -81,7 +87,8 @@ const movieCollection2 = [
         releaseYear: 2009,
         ticketPrice: 220,
         isAvailable: true,
-        image: "/images/KingOfSalangpur.jpg"
+        image: "/images/KingOfSalangpur.jpg",
+        city: ["Delhi", "Lucknow", "Pune"]
     },
 
     {
@@ -93,7 +100,8 @@ const movieCollection2 = [
         releaseYear: 2008,
         ticketPrice: 270,
         isAvailable: false,
-        image: "/images/Matrubhumi.jpg"
+        image: "/images/Matrubhumi.jpg",
+        city: ["Lucknow"]
     }
 
 ];
@@ -102,35 +110,7 @@ const movieContainer = document.getElementById("movieContainer");
 
 movieCollection2.forEach((movie) => {
 
-    const movieCard = document.createElement("div");
-    movieCard.className = "col-12 col-sm-6 col-md-4 col-lg-3 p-3";
-    
-    const figure = document.createElement("figure");
-    figure.className = "card";
-
-    const image = document.createElement("img");
-    image.src = movie.image;
-    image.alt = movie.name;
-    image.className = "card-img-top";
-
-    const figcaption = document.createElement("figcaption");
-    figcaption.className = "card-body";
-
-    const heading = document.createElement("h3");
-    heading.textContent = movie.name;
-
-    const rating = document.createElement("p");
-    rating.textContent = `Rating: ${movie.rating}`;
-
-    const button = document.createElement("button");
-    button.className = "btn btn-outline-danger Add";
-    button.textContent = "Add to Watchlist";
-
-
-    figcaption.append(heading, rating, button);
-    figure.append(image, figcaption);
-    movieCard.appendChild(figure);
-    movieContainer.appendChild(movieCard);
+    renderMovieCard(movie);
 
 });
 
@@ -177,7 +157,9 @@ addButtons.forEach((button) => {
 
 const watchlistMenu = document.getElementById("watchlist-menu");
 
-watchlist.addEventListener("click", displayList);
+if (watchlistMenu != null){
+    watchlist.addEventListener("click", displayList);
+}
 
 function displayList() {
 
@@ -189,7 +171,9 @@ function displayList() {
 
 const searchButton = document.getElementById("searchBtn");
 
-searchButton.addEventListener("click", searchMovies);
+if (searchButton != null){
+    searchButton.addEventListener("click", searchMovies);
+}
 
 function searchMovies(){
 
@@ -207,7 +191,92 @@ function searchMovies(){
     }
 
 
-    results.forEach((movie) => {
+   results.forEach(movie => {
+        
+        renderMovieCard(movie);
+    });
+}
+
+const CityButtons = document.querySelectorAll(".cityBtn")
+
+CityButtons.forEach((button) => {
+
+    button.addEventListener("click", () => {
+        const selectedCity = button.textContent.trim();
+
+        searchMovieByCity(selectedCity);
+    });
+    
+
+});
+
+function searchMovieByCity(selectedCity){
+    movieContainer.innerHTML = "";
+
+    const results = movieCollection2.filter((movie) => {
+        return movie.city.includes(selectedCity);
+    });
+
+    results.forEach(movie => {
+        
+        renderMovieCard(movie);
+    });
+
+}
+
+const filterBtn = document.getElementById("filterBtn");
+
+if (filterBtn != null){
+    filterBtn.addEventListener("click", filterMovies);
+}
+
+function filterMovies() {
+
+    const selectedGenres = Array.from(
+        document.querySelectorAll(".genre:checked")
+    ).map(checkbox => checkbox.value);
+
+    const selectedLanguages = Array.from(
+        document.querySelectorAll(".language:checked")
+    ).map(checkbox => checkbox.value);
+
+
+    let results = movieCollection2.filter(movie => {
+
+        const genreMatch =
+            selectedGenres.length === 0 ||
+            selectedGenres.some(genre => movie.genre === genre);
+
+        const languageMatch =
+            selectedLanguages.length === 0 ||
+            selectedLanguages.some(language => movie.language === language);
+
+        return genreMatch && languageMatch;
+
+    });
+
+
+    const sortOrder = document.getElementById("ratingSort").value;
+
+    if (sortOrder === "high") {
+        results.sort((a, b) => b.rating - a.rating);
+    }
+
+    else if (sortOrder === "low") {
+        results.sort((a, b) => a.rating - b.rating);
+    }
+    
+
+    movieContainer.innerHTML = "";
+
+    results.forEach(movie => {
+        
+        renderMovieCard(movie);
+    });
+
+}
+
+function renderMovieCard(movie){
 
     const movieCard = document.createElement("div");
     movieCard.className = "col-12 col-sm-6 col-md-4 col-lg-3 p-3";
@@ -219,6 +288,10 @@ function searchMovies(){
     image.src = movie.image;
     image.alt = movie.name;
     image.className = "card-img-top";
+
+    image.onclick = () => {
+        window.open(`movieDetails.html?id=${movie.id}`, "_blank");
+    };
 
     const figcaption = document.createElement("figcaption");
     figcaption.className = "card-body";
@@ -237,7 +310,40 @@ function searchMovies(){
     figcaption.append(heading, rating, button);
     figure.append(image, figcaption);
     movieCard.appendChild(figure);
-    movieContainer.appendChild(movieCard);
 
-    });
+    if (movieContainer != null) {
+
+        movieCollection2.forEach(movie => {
+            renderMovieCard(movie);
+
+        });
+
+    }
 }
+
+const movieImage = document.getElementById("movieImage");
+
+if (movieImage != null) {
+
+    const params = new URLSearchParams(window.location.search);
+
+    const movieId = Number(params.get("id"));
+
+    const selectedMovie = movieCollection2.find(
+        movie => movie.id === movieId
+    );
+
+    if (selectedMovie != null) {
+
+        document.title = selectedMovie.name;
+
+        movieImage.src = selectedMovie.image;
+        movieImage.alt = selectedMovie.name;
+
+        document.getElementById("movieName").textContent = selectedMovie.name;
+    }
+}
+
+
+
+

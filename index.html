@@ -61,16 +61,91 @@
 
                         <ul class="dropdown-menu dropdown-menu-end">
 
-                            <li><button class="dropdown-item" type="button">Mumbai</button></li>
-                            <li><button class="dropdown-item" type="button">Delhi</button></li>
-                            <li><button class="dropdown-item" type="button">Pune</button></li>
-                            <li><button class="dropdown-item" type="button">Lucknow</button></li>
-                            <li><button class="dropdown-item" type="button">Chennai</button></li>
+                            <li><button class="dropdown-item cityBtn" type="button">Mumbai</button></li>
+                            <li><button class="dropdown-item cityBtn" type="button">Delhi</button></li>
+                            <li><button class="dropdown-item cityBtn" type="button">Pune</button></li>
+                            <li><button class="dropdown-item cityBtn" type="button">Lucknow</button></li>
+                            <li><button class="dropdown-item cityBtn" type="button">Chennai</button></li>
 
                         </ul>
 
 
                     </div>
+
+                    <div class="dropdown filter">
+
+                        <button class="btn btn-secondary dropdown-toggle"
+                                type="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
+                            Filters
+
+                        </button>
+
+                        <div class="dropdown-menu p-3">
+
+                            <h6>Genre</h6>
+
+                            <div class="form-check">
+                                <input class="form-check-input genre"
+                                    type="checkbox" value="Action">
+                                <label class="form-check-label">Action</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input genre"
+                                    type="checkbox" value="Sci-Fi">
+                                <label class="form-check-label">Sci-Fi</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input genre"
+                                    type="checkbox" value="Drama">
+                                <label class="form-check-label">Drama</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input genre"
+                                    type="checkbox" value="Comedy">
+                                <label class="form-check-label">Comedy</label>
+                            </div>
+
+                            <hr>
+
+                            <h6>Language</h6>
+
+                            <div class="form-check">
+                                <input class="form-check-input language"
+                                    type="checkbox" value="English">
+                                <label class="form-check-label">English</label>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input language"
+                                    type="checkbox" value="Hindi">
+                                <label class="form-check-label">Hindi</label>
+                            </div>
+
+                            <hr>
+
+                            <h6>Sort by rating</h6>
+
+                            <select id="ratingSort" class="form-select">
+                                <option value="">Default</option>
+                                <option value="high">Highest to Lowest</option>
+                                <option value="low">Lowest to Highest</option>
+                            </select>
+
+                            <button type="button" class="btn btn-dark ms-2 my-3" id="filterBtn">
+                                Apply Filters
+                            </button>
+
+                         </div>
+
+                    </div>
+
+                
 
 
                     <button type="button" 
